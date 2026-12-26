@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TitanPro" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#69F0AE</item>
+        <item name="colorPrimaryVariant">#06100C</item>
+        <item name="colorOnPrimary">#06100C</item>
+        <item name="android:statusBarColor">#06100C</item>
+        <item name="android:navigationBarColor">#06100C</item>
+        <item name="android:windowBackground">#06100C</item>
+    </style>
+</resources>
